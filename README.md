@@ -1,82 +1,197 @@
-![github-header-image](https://github.com/adit26data/adit26data/assets/98691664/423cc9e5-6db2-4a6d-ac81-c5a3f238f013)
+ <div align="center">
 
-[![Github Badge](https://img.shields.io/github/followers/adit26data?style=social)](https://github.com/adit26data)
+# Hi 👋, I'm <span style="color:#00D2FF;">Adit Kaushal</span>
 
-[![](https://visitcount.itsvg.in/api?id=adit26data&icon=0&color=0)](https://visitcount.itsvg.in)
+### ⚡ Software Engineer II @ Sabre | Backend Engineering | AI & Full-Stack Development
 
-
-
-- 🌱 I’m currently working with **Spring, React, RxJS, Selenium, TestNG** and machine learning concepts!!
-
-- 📫 How to reach me **kaushaladit26@gmail.com**
-
-- 📟 <a href="https://portfolio-adit-nextjs.vercel.app/">Portfolio link</a>
-
-## Coding Profile:
-<span>
-<a href="https://leetcode.com/Adit26-2003/">
-<img height="316" src="https://leetcard.jacoblin.cool/Adit26-2003?theme=dark&font=Ubuntu&cache=14400&ext=contest&sheets=https://gist.githubusercontent.com/Risshab_Singla/5e715e284c89cace8f5fa09f7fb930b8/raw/ec0be570f114124b1a2156a660d67baa0ab5639d/leetcode_stats_card.css" alt="Adit Kaushal Leetcode Stats"/>
-</a>
-</span>
-
-
-### <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Developer.gif" width="45" /> About Me:
-- 🏦 I'm an engineer at Sabre Corporation and I am passionate about learning new technologies.
-    <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
-- 💻 I enjoy working with **Full Stack Web Frameworks**
-- 💬 Talk to me about football, books, carrom, history, films and pretty much anything else.
-- 👯 We can connect to play some games like AmongUS, Stumble Guys and Racing games.
-- 👔Interned as technical trainee at INMAS-DRDO and built a foundational prototype model for long distance file transfer and inventory management system GUI desktop app using tkinter, sqlite3 and a plethora of python libraries.
-- ☁Certified AWS Cloud Practitioner and Google Cloud Digital Leader.
-- Also participating in the Google Cloud Arcade 2023 for September to December months
-- ☄<a href="https://drive.google.com/file/d/15WaVm3SD7NEZp42DWw-g6a0fHLxCZaCl/view">Resume</a>
-- ☄<a href="https://www.commudle.com/users/e4bb7ae1d65a57dd0c7586fa63c844bd">Google Commudle</a>
-- 💻<a href="https://leetcode.com/Adit26-2003/">Leetcode profile</a>
-
-### Badges
-#### AWS-GCP Cloud Badges
-<p>
-<img alt="AWS-Certified-Cloud-Practitioner" src="https://images.credly.com/size/680x680/images/73e4a58b-a8ef-41a3-a7db-9183dd269882/image.png" width="150px"/>
-<img alt="AWS-Certified-Cloud-Practitioner" src="https://images.credly.com/size/220x220/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="150px"/>
-<img alt="Google CDL" src="https://api.accredible.com/v1/frontend/credential_website_embed_image/badge/89056949" width="150px"/>
+<p align="center">
+  <a href="https://www.linkedin.com/in/adit-kaushal-34bab221b/">
+    <img src="https://img.shields.io/badge/LinkedIn-Adit_Kaushal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:kaushaladit26@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/adit26data">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </p>
 
-### Socials
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.facebook.com/people/Adit-Kaushal/pfbid0TLwvCTTVXDkibGFeTYDVgs5nZU78GTWnB8j1jAJBpdwzLcE65Ckf9DUPh9ZvibEcl/"><img src="https://user-images.githubusercontent.com/74038190/235294010-ec412ef5-e3da-4efa-b1d4-0ab4d4638755.gif" width="100"></a>
-<a href="https://www.linkedin.com/in/adit-kaushal-34bab221b/"><img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="100"></a>
-<a href="https://www.instagram.com/adit26data/"><img src="https://user-images.githubusercontent.com/74038190/235294013-a33e5c43-a01c-43f6-b44d-a406d8b4ab75.gif" width="100"></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=adit26data&label=PROFILE%20VIEWS&color=0077b5&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/badge/Open_To-Engineering_Opportunities-success?style=for-the-badge" alt="Open to Opportunities"/>
 </p>
 
-## 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-
+</div>
 
 ---
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 👨‍💻 Professional Summary & Engineering Philosophy
 
+I am a **Software Engineer II at Sabre Corporation**, working on enterprise airline technology and passenger experience solutions. My experience spans backend engineering, airline order management systems, payment workflows, performance testing, and AI-powered productivity solutions.
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=adit26data&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=adit26data&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=adit26data&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I enjoy solving complex engineering problems, building scalable software systems, and exploring how artificial intelligence can improve business operations and decision-making. Beyond development, I have experience leading cross-team engineering initiatives, contributing to product innovation, and building solutions that bridge technology with real-world business requirements.
 
+```json
+{
+  "name": "Adit Kaushal",
+  "role": "Software Engineer II",
+  "company": "Sabre Corporation",
+  "location": "Bengaluru, India",
+  "education": "B.Tech Computer Science - VIT Vellore",
+  "cgpa": "9.69",
+  "current_focus": [
+    "Backend Engineering",
+    "Generative AI Applications",
+    "System Design",
+    "Agentic AI"
+  ],
+  "interests": [
+    "Artificial Intelligence",
+    "Product Engineering",
+    "Full-Stack Development"
+  ]
+}
+```
 
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=adit26data&bg_color=000000&color=ffffff&line=5cb5c7&point=c2bdbd&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+---
 
-# Hacktoberfest 2023 Board
-[![An image of @adit26data's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/adit26data)](https://holopin.io/@adit26data)
-### ✍️ Dev Quote
+### 💼 Professional Experience
 
+```text
+├── ✈️ Sabre Corporation ───────────── Software Engineer II
+│   │                                  Jan 2025 – Present
+│   │
+│   ├── Passenger Upgrade Features for Virgin Australia,
+│   │   focusing on Right To Fly and subsequent RBD Cabin upgrades.
+│   │
+│   ├── Led and managed OMS maintenance sprints across
+│   │   KRK and BLR engineering teams, coordinating 15–20 people.
+│   │
+│   ├── Developed core airline order management capabilities
+│   │   involving residual/voucher exchanges, cancellations,
+│   │   waiver execution and ancillary offer handling.
+│   │
+│   ├── Worked on payment exposition for the new SabreMosaic OMS.
+│   │
+│   ├── Authored close to 100 Apache JMeter performance scripts
+│   │   covering multiple product features.
+│   │
+│   ├── Developed AI-powered engineering productivity tools,
+│   │   including automated host PNR creation and order visualization.
+│   │
+│   └── Improved SSI QA test coverage from 40.34% to 84.33%
+│       by developing and debugging 200+ test cases.
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light)
+├── 🔬 INMAS, DRDO ─────────────────── Technical Intern
+│   │                                  Aug 2023 – Sep 2023
+│   │
+│   ├── Developed IndiaGovLink, a Python-based GUI solution
+│   │   for communication and file transfer.
+│   │
+│   ├── Integrated approximately five DRDO laboratories
+│   │   with an inventory management system.
+│   │
+│   └── Implemented SQLite-based user information management
+│       and inventory data retrieval.
+```
 
+---
 
-Inspired by [@actuallyaryaman](https://github.com/actuallyaryaman/actuallyaryaman)
+### 🛠️ Technical Skills & Engineering Toolkit
 
+| Domain | Technologies & Skills |
+|---|---|
+| Programming Languages | `C++` · `Java` · `SQL` · `JavaScript` · `Python` |
+| Backend Development | `Node.js` · `Spring Boot` · `Express.js` · `REST APIs` |
+| Frontend Development | `React.js` · `Next.js` · `TypeScript` · `Tailwind CSS` |
+| Testing & Quality | `Selenium` · `TestNG` · `Apache JMeter` |
+| Core Competencies | `Data Structures & Algorithms` · `Full-Stack Development` · `ML, DL and Agentic Solutions` |
 
+---
 
+### 🚀 Highlighted Projects
 
+| Project | Description | Technology Stack |
+|---|---|---|
+| 🤖 **Pandora** | Multi-utility AI development platform featuring natural-language-to-UML generation, PDF summarization, network perimeter visualization, and JavaScript code quality analysis. | Next.js, TypeScript, MongoDB, Gemini, Mermaid.js, Vis.js, D3.js |
+| 🌐 **VGroups** | Secure community navigation platform with authenticated student access, professor-specific communities, sentiment-based student reviews, and Google Sheets integration. | MERN Stack, Google Sheets API, SentimentNPM |
+| 🏛️ **IndiaGovLink** | Government laboratory communication and file-transfer GUI integrated with inventory management capabilities. | Python, SQLite |
 
+---
+
+### 🏆 Achievements & Recognition
+
+- 🥇 **Winner – Google-Sabre CoIN Agora Hackathon 2026:** Developed SkyLens AI, a conversational AI-based strategy copilot for network planning and optimization.
+- 🥇 **Winner – GlobalBlitz'25:** Built a proof of concept using dynamic overbooking as a revenue-generation strategy with AI integration.
+- 🏅 **Finalist – Global Sabre Ideathon, Big Pitch:** Recognized for an innovative technology-driven solution.
+- 🥈 **Second Runner-Up – Sabre Intern Hackathon 2025:** Developed a proactive disruption management engine with a unified dashboard.
+- 🎓 **Academic Excellence:** Secured 10th rank among 3,000 students in VIT Vellore's Computer Science and Engineering branch.
+- 🌱 **Hacktoberfest 2023:** Contributed to four beginner-friendly open-source projects and ranked among the first 50,000 global contributors.
+
+---
+
+### 🎓 Education & Certifications
+
+**Vellore Institute of Technology, Vellore**
+
+- B.Tech – Computer Science and Engineering (2021–2025)
+- CGPA: **9.69 / 10**
+- Secured 10th rank among 3,000 CSE students.
+
+**Certifications**
+
+- Google Cloud Digital Leader
+- AWS Certified Cloud Practitioner
+- Full Stack Web Development – Udemy
+
+---
+
+### 🌟 Leadership & Community
+
+**IEEE – Professional Communication Society, VIT**
+
+*Editorial Chair | January 2022 – April 2024*
+
+- Oversaw editorial, technical, and literary content for the chapter's publications.
+- Collaborated with members to organize events during VIT's Riviera'23 and Gravitas'23 festivals.
+- Contributed to promotional and communication initiatives.
+
+---
+
+### 📊 GitHub Activity & Metrics
+
+<div align="center">
+
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=adit26data&show_icons=true&theme=radical&rank_icon=github&include_all_commits=true&hide_border=false" alt="GitHub Stats"/>
+
+<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=adit26data&layout=compact&theme=radical&hide_border=false" alt="Top Languages"/>
+
+<img src="https://github-readme-streak-stats-rho.vercel.app/?user=adit26data&theme=radical&hide_border=false" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+### 🔍 Engineering Interests & Technical Keywords
+
+<details>
+<summary><strong>Explore my technical interests and areas of expertise</strong></summary>
+
+- **Software Engineering:** Software Development, Backend Engineering, Full-Stack Development, Object-Oriented Programming, Data Structures and Algorithms.
+- **Airline Technology:** Airline Order Management Systems, SabreMosaic, Passenger Upgrades, Ancillary Offers, Residual and Voucher Exchanges, Payment Workflows.
+- **Backend & APIs:** Java, Spring Boot, Node.js, REST APIs, SQL, MongoDB.
+- **AI & Automation:** Generative AI, AI Productivity Tools, Conversational AI, Agentic AI
+- **Testing & Performance:** Apache JMeter, Selenium, TestNG, Automated Testing, Performance Testing, Code Coverage.
+- **Product & Innovation:** Technology-driven Product Development, AI-powered Business Solutions, Engineering Leadership, Hackathons.
+
+</details>
+
+---
+
+<div align="center">
+
+⚡ *"Building technology that solves real-world problems, one system at a time."*
+
+**© 2026 Adit Kaushal**
+
+</div>
